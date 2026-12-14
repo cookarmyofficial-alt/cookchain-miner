@@ -4,11 +4,11 @@ Mine COOK on Cookchain Mainnet using your CPU. Choose **one** download for your 
 
 | Device | Download | Requirements |
 | --- | --- | --- |
-| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/CookRandomX-1.3.apk)** | v1.3 · Android 10 or later · ARM64 or x86-64 |
+| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.2/CookRandomX-1.3.2.apk)** | v1.3.2 · Android 10 or later · ARM64 or x86-64 |
 | Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/Cookchain-Solo-Miner-Setup-x64-1.3.0.exe) | v1.3.0 · Windows x64 |
 | Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/cookchain-solo-v1.3.0.tar.gz) | v1.3.0 · Linux x86-64 with Docker |
 
-[SHA-256 checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
+[Android checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.2/SHA256SUMS.txt) · [Desktop checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
 
 Verify the downloaded file against its checksum before installation. GitHub's automatic source archives contain the repository files. Use the downloads above to get the miners.
 
