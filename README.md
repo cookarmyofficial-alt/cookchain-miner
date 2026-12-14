@@ -4,11 +4,11 @@ Mine COOK on Cookchain Mainnet using your CPU. Choose **one** download for your 
 
 | Device | Download | Requirements |
 | --- | --- | --- |
-| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.2.1/CookRandomX-1.2.apk)** | v1.2 · Android 10 or later · ARM64 or x86-64 |
-| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.2.1/Cookchain-Solo-Miner-Setup-x64-1.2.1.exe) | v1.2.1 · Windows x64 |
-| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.2.1/cookchain-solo-v1.2.1.tar.gz) | v1.2.1 · Linux x86-64 with Docker |
+| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/CookRandomX-1.3.apk)** | v1.3 · Android 10 or later · ARM64 or x86-64 |
+| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/Cookchain-Solo-Miner-Setup-x64-1.3.0.exe) | v1.3.0 · Windows x64 |
+| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/cookchain-solo-v1.3.0.tar.gz) | v1.3.0 · Linux x86-64 with Docker |
 
-[SHA-256 checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.2.1/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
+[SHA-256 checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
 
 Verify the downloaded file against its checksum before installation. GitHub's automatic source archives contain the repository files. Use the downloads above to get the miners.
 
@@ -17,6 +17,10 @@ Verify the downloaded file against its checksum before installation. GitHub's au
 Default URL: [https://cookscan.net/miningpool](https://cookscan.net/miningpool). The pool distributes round data and forwards signed proofs. The contract pays the winner directly. No pool fee. Gas sponsorship depends on relay capacity. In direct mode, desktop clients send signed anonymous speed reports to Cookscan. Set COOK_REPORT_RATE=0 on Linux to disable direct reports. Each pool session reports an anonymous worker ID and hashrate. Submitted payout addresses and transaction hashes are public. Use only a trusted Cookchain-compatible HTTPS pool.
 
 Android: edit **Solo pool URL** before starting. Windows: press Enter for sponsored mode, then accept the default or enter another URL. Linux: change `COOK_POOL_URL` below.
+
+## Worker statistics
+
+On the pool page, enter your payout address or click a wallet in the results. The short worker ID identifies a running session and changes on restart. Each pool miner reports its platform, anonymous session ID, speed and local target hit count. Its public payout address becomes associated with the session upon submission. A local hit is not a payout: only the best eligible proof per batch is sent. Temporary overload triggers limited retries within the current round.
 
 ## Android smartphones
 
