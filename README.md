@@ -4,11 +4,11 @@ Mine COOK on Cookchain Mainnet using your CPU. Choose **one** download for your 
 
 | Device | Download | Requirements |
 | --- | --- | --- |
-| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/CookRandomX-1.4.apk)** | v1.4 · Android 10 or later · ARM64 or x86-64 |
-| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/Cookchain-Solo-Miner-Setup-x64-1.4.0.exe) | v1.4.0 · Windows x64 |
-| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/cookchain-solo-v1.4.0.tar.gz) | v1.4.0 · Linux x86-64 with Docker |
+| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.1/CookRandomX-1.4.apk)** | v1.4 · Android 10 or later · ARM64 or x86-64 |
+| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.1/Cookchain-Solo-Miner-Setup-x64-1.4.0.exe) | v1.4.0 · Windows x64 |
+| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.1/cookchain-solo-v1.4.1.tar.gz) | v1.4.1 · Linux x86-64 with Docker |
 
-[Android checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/SHA256SUMS.txt) · [Desktop checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
+[Android checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.1/SHA256SUMS.txt) · [Desktop checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.1/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
 
 Verify the downloaded file against its checksum before installation. GitHub's automatic source archives contain the repository files. Use the downloads above to get the miners.
 
