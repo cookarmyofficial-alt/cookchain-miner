@@ -4,11 +4,11 @@ Mine COOK on Cookchain Mainnet using your CPU. Choose **one** download for your 
 
 | Device | Download | Requirements |
 | --- | --- | --- |
-| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.2/CookRandomX-1.1.apk)** | v1.1 · Android 10 or later · ARM64 or x86-64 |
-| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.2/Cookchain-Solo-Miner-Setup-x64-1.1.1.exe) | v1.1.1 · Windows x64 |
-| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.2/cookchain-solo-v1.tar.gz) | v1.1.2 · Linux x86-64 with Docker |
+| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.3/CookRandomX-1.1.apk)** | v1.1 · Android 10 or later · ARM64 or x86-64 |
+| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.3/Cookchain-Solo-Miner-Setup-x64-1.1.3.exe) | v1.1.3 · Windows x64 |
+| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.3/cookchain-solo-v1.1.3.tar.gz) | v1.1.3 · Linux x86-64 with Docker |
 
-[SHA-256 checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.2/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
+[SHA-256 checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.3/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
 
 Verify the downloaded file against its checksum before installation. GitHub's automatic source archives contain the repository files. Use the downloads above to get the miners.
 
