@@ -4,13 +4,19 @@ Mine COOK on Cookchain Mainnet using your CPU. Choose **one** download for your 
 
 | Device | Download | Requirements |
 | --- | --- | --- |
-| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.3/CookRandomX-1.1.apk)** | v1.1 · Android 10 or later · ARM64 or x86-64 |
-| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.3/Cookchain-Solo-Miner-Setup-x64-1.1.3.exe) | v1.1.3 · Windows x64 |
-| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.3/cookchain-solo-v1.1.3.tar.gz) | v1.1.3 · Linux x86-64 with Docker |
+| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.2.0/CookRandomX-1.2.apk)** | v1.2 · Android 10 or later · ARM64 or x86-64 |
+| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.2.0/Cookchain-Solo-Miner-Setup-x64-1.2.0.exe) | v1.2.0 · Windows x64 |
+| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.2.0/cookchain-solo-v1.2.0.tar.gz) | v1.2.0 · Linux x86-64 with Docker |
 
-[SHA-256 checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.1.3/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
+[SHA-256 checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.2.0/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
 
 Verify the downloaded file against its checksum before installation. GitHub's automatic source archives contain the repository files. Use the downloads above to get the miners.
+
+## Solo pool
+
+Default URL: [https://cookscan.net/miningpool](https://cookscan.net/miningpool). The pool distributes round data and forwards signed proofs. The contract pays the winner directly. No pool fee. Gas sponsorship depends on relay capacity. Each session reports an anonymous worker ID and hashrate. Submitted payout addresses and transaction hashes are public. Use only a trusted Cookchain-compatible HTTPS pool.
+
+Android: edit **Solo pool URL** before starting. Windows: press Enter for sponsored mode, then accept the default or enter another URL. Linux: change `COOK_POOL_URL` below.
 
 ## Android smartphones
 
@@ -31,22 +37,15 @@ Run the installer and open Cookchain Solo Miner. Press Enter for sponsored minin
 
 ## Linux
 
-Extract the archive into an empty directory. From that directory, build the image and create a persistent volume for the gas signer.
+Extract the archive into an empty directory. Replace the payout placeholder with your public COOK address. Protect the volume containing your local signing material.
 
 ```sh
 docker build -t cookchain-solo .
 docker volume create cook-mining-data
-docker run --rm -v cook-mining-data:/mining-data --entrypoint /usr/local/bin/node cookchain-solo gas-address.cjs
+docker run --rm -v cook-mining-data:/mining-data -e COOK_POOL_URL=https://cookscan.net/miningpool -e BENEFICIARY=YOUR_PUBLIC_COOK_ADDRESS cookchain-solo
 ```
 
-The last command prints the public gas address. This version pays transaction fees from that address. Protect the volume because it contains the signing key. Ensure the signer has COOK for gas. Replace the placeholder below with your public payout address before running.
-
-```sh
-docker run --rm -v cook-mining-data:/mining-data \
-  -e COOK_CHAIN_ID=20261001 -e RPC=https://rpc.cookscan.net/evm \
-  -e CONTRACT=0x34a8b10391cfe37b90be37755b9fa2a4dec184d9 \
-  -e BENEFICIARY=YOUR_PUBLIC_COOK_ADDRESS cookchain-solo
-```
+For direct self-funded mining set `COOK_POOL_URL=solo`. First run `docker run --rm -v cook-mining-data:/mining-data --entrypoint /usr/local/bin/node cookchain-solo gas-address.cjs` and fund that gas address. Finish any pending self-funded settlements in direct mode before switching.
 
 ## How rewards work
 
