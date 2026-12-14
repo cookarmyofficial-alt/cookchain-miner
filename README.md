@@ -4,11 +4,11 @@ Mine COOK on Cookchain Mainnet using your CPU. Choose **one** download for your 
 
 | Device | Download | Requirements |
 | --- | --- | --- |
-| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.2/CookRandomX-1.3.2.apk)** | v1.3.2 · Android 10 or later · ARM64 or x86-64 |
-| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/Cookchain-Solo-Miner-Setup-x64-1.3.0.exe) | v1.3.0 · Windows x64 |
-| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/cookchain-solo-v1.3.0.tar.gz) | v1.3.0 · Linux x86-64 with Docker |
+| **Android smartphone** | **[Download the Android app (.apk)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/CookRandomX-1.4.apk)** | v1.4 · Android 10 or later · ARM64 or x86-64 |
+| Windows PC | [Download the installer (.exe)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/Cookchain-Solo-Miner-Setup-x64-1.4.0.exe) | v1.4.0 · Windows x64 |
+| Linux PC or server | [Download the Docker build package (.tar.gz)](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/cookchain-solo-v1.4.0.tar.gz) | v1.4.0 · Linux x86-64 with Docker |
 
-[Android checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.2/SHA256SUMS.txt) · [Desktop checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.3.0/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
+[Android checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/SHA256SUMS.txt) · [Desktop checksums](https://github.com/cookarmyofficial-alt/cookchain-miner/releases/download/v1.4.0/SHA256SUMS.txt) · [All releases](https://github.com/cookarmyofficial-alt/cookchain-miner/releases)
 
 Verify the downloaded file against its checksum before installation. GitHub's automatic source archives contain the repository files. Use the downloads above to get the miners.
 
@@ -20,7 +20,7 @@ Android: edit **Solo pool URL** before starting. Windows: press Enter for sponso
 
 ## Worker statistics
 
-On the pool page, enter your payout address or click a wallet in the results. The short worker ID identifies a running session and changes on restart. Each pool miner reports its platform, anonymous session ID, speed and local target hit count. Its public payout address becomes associated with the session upon submission. A local hit is not a payout: only the best eligible proof per batch is sent. Temporary overload triggers limited retries within the current round.
+On the pool page, enter your payout address or click a wallet in the results. The short worker ID identifies a running session and changes on restart. Each pool miner reports its platform, anonymous session ID, speed and local target hit count. Its public payout address becomes associated with the session upon submission. A local hit is not a payout: the clients send nonce and score reports in batches, with a signed proof for the best hit per batch. The pool checks competitive candidates and submits improvements during the final eight blocks. Received reports are unverified. Network delays, invalid work and sponsorship limits can prevent inclusion. Mining continues during uploads. Monitor battery, heat and CPU use. Temporary overload triggers limited retries within the current round.
 
 ## Android smartphones
 
@@ -37,7 +37,7 @@ Mining can generate substantial heat and drain the battery. Start with a low thr
 
 ## Windows
 
-Run the installer and open Cookchain Solo Miner. Press Enter for sponsored mining or type `SELF` to pay your own network fees. Follow the prompts and verify your public COOK payout address before starting.
+Run the installer and open Cookchain Solo Miner. Enter your public COOK payout address in the dashboard and select Start mining. Close the window to stop. Console.cmd retains the optional SELF mode for self-funded direct mining.
 
 ## Linux
 
